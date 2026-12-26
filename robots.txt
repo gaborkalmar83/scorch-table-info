@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scorchtable.kalmarium.com/sitemap.xml
